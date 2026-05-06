@@ -1,4 +1,10 @@
 This is a quick cheat sheet for common commands/scripts that you may use in your day-to-day travels.
+# git
+- `git fetch --prune` - Prunes remote branches that no longer exist on the server (Does not remove your local branch)
+- `git branch -vv | awk '/: gone]/ {print $1}' | xargs git branch -D` - Delete all local branches whose remotes have been pruned
+
+---
+
 # vi
 
 - `dd` - delete current line
