@@ -40,7 +40,7 @@ Delete a single pvc:
 kubectl delete pvc RESOURCE_NAME -n NAMESPACE 
 ```
 
-Remove Finalizer from a single resource:
+Remove Finalizer from a single resource (Change `pvc` to the actual resource kind):
 ```bash
 kubectl patch pvc RESOURCE_NAME -n NAMESPACE -p '{"metadata":{"finalizers":null}}'
 ```
@@ -48,6 +48,11 @@ kubectl patch pvc RESOURCE_NAME -n NAMESPACE -p '{"metadata":{"finalizers":null}
 Copy files from a folder on the host to a pod:
 ```bash
 kubectl cp /path/to/local/folder/. namespace/podname:/path/in/pod/
+```
+
+Rolling restart on a deployment (Necessary after ConfigMap changes)
+```bash
+kubectl rollout restart deployment/APPNAME -n NAMESPACE
 ```
 
 ## ArgoCD
