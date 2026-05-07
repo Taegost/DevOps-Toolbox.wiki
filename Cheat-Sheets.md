@@ -60,6 +60,11 @@ Rolling restart on a deployment (Necessary after ConfigMap changes)
 kubectl rollout restart deployment/APPNAME -n NAMESPACE
 ```
 
+View the status of a rolling restart on a deployment (This command will hold the thread until everything is up and running)
+```bash
+kubectl rollout status deployment/APPNAME -n NAMESPACE
+```
+
 ## ArgoCD
 Login:
 ```bash
