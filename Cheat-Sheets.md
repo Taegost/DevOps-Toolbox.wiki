@@ -5,6 +5,11 @@ This is a quick cheat sheet for common commands/scripts that you may use in your
 
 ---
 
+# bash
+- `watch -n 10 'ps -o pid,etime,stat,cmd -p PID'` - Same as running `ps aux PID` every 10 seconds, useful to watch for when a process completes. You can put multiple PIDs by separating them with a space.
+
+---
+
 # vi
 
 - `dd` - delete current line
