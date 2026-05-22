@@ -1,3 +1,9 @@
+# Hotkeys
+- CTRL-G - VIM mode
+
+## If using tmux
+- CTRL-B, D - Detach from session
+
 # Plugins
 ## Compound Engineering
 `/ce-strategy` is upstream of the loop -- it captures the product's target problem, approach, persona, metrics, and tracks as a short durable anchor at `STRATEGY.md`. Ideate, brainstorm, and plan read it as grounding when present, so strategy choices flow into feature conception, prioritization, and spec.
