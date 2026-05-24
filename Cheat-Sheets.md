@@ -65,6 +65,16 @@ View the status of a rolling restart on a deployment (This command will hold the
 kubectl rollout status deployment/APPNAME -n NAMESPACE
 ```
 
+View the previous pods logs (Good for crash-loops where you can't see the logs)
+```bash
+kubectl logs --previous
+```
+Example:
+```bash
+kubectl logs -n librechat deployment/rag-api --previous
+```
+
+
 ## ArgoCD
 Login:
 ```bash
