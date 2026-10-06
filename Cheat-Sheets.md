@@ -95,4 +95,19 @@ Refresh all apps
 ```bash
 argocd app list -o name | xargs -I {} argocd app get {} --refresh
 ```
+# Cloud
+## Azure
+Login using device code (Required with dev container)
+```bash
+az login --use-device-code
+```
 
+Change Subscription
+```bash
+az account set --subscription "Name of Subscription"
+```
+
+SSH to VM
+```bash
+az ssh vm -g resource_group_name -n vm_name_in_az
+```
