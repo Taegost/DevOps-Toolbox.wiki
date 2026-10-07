@@ -74,7 +74,6 @@ Example:
 kubectl logs -n librechat deployment/rag-api --previous
 ```
 
-
 ## ArgoCD
 Login:
 ```bash
@@ -95,6 +94,9 @@ Refresh all apps
 ```bash
 argocd app list -o name | xargs -I {} argocd app get {} --refresh
 ```
+
+---
+
 # Cloud
 ## Azure
 Login using device code (Required with dev container)
@@ -110,4 +112,10 @@ az account set --subscription "Name of Subscription"
 SSH to VM
 ```bash
 az ssh vm -g resource_group_name -n vm_name_in_az
+```
+
+# Docker
+Run this devcontainer with `.ssh` volume
+```bash
+docker run -it -rm --user vscode -v "$HOME/.ssh":/home/vscode/.ssh taegost/devops-toolbox:latest bash
 ```
